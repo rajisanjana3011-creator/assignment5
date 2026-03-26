@@ -1,0 +1,45 @@
+*{
+margin: 0;
+padding: 0;
+}
+/* Hero Section */
+.hero-section{
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.65)),
+     url('https://i.pinimg.com/736x/a5/8e/eb/a58eeb3a7440f319ed90b99ef36cc48b.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: white;
+}
+
+.about-section{
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.65)),
+     url('https://i.pinimg.com/736x/7f/3e/b7/7f3eb7491d121250161874bc3f37c88a.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: white;
+}
+.activity-card-img{
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+}
+.features-section{
+    background-color:aqua; 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color:black;
+}
+.contact-section{
+    background-color: bisque;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: black;
+}
